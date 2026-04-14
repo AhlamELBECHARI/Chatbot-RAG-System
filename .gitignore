@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.next/
+out/
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+vproc/
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.prototxt
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Databases & Large Files
+*.db
+*.sqlite3
+chroma_db/
+chroma_db_clean_v2/
+chroma_db_iso_clean/
+iso_vector_db/
+*.pdf
+# (Keep documents folder if you want others to see example PDFs, 
+# otherwise uncomment the next line)
+# documents/ 
+
+# Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.flaskenv
+
+# OS
+.DS_Store
+Thumbs.db

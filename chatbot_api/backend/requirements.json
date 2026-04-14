@@ -1,0 +1,29 @@
+{
+  "exigences": [
+    {
+      "reference": "ISO 9001:2015 - § 7.2 a)",
+      "texte": "Déterminer les compétences nécessaires pour le personnel effectuant un travail sous le contrôle de l'organisme et qui a une incidence sur les performances et l'efficacité du SMQ.",
+      "categorie": "Compétences"
+    },
+    {
+      "reference": "ISO 9001:2015 - § 7.2 b)",
+      "texte": "S'assurer que ces personnes sont compétentes sur la base d'une formation initiale ou professionnelle ou d'une expérience appropriée.",
+      "categorie": "Compétences"
+    },
+    {
+      "reference": "ISO 9001:2015 - § 7.2 c)",
+      "texte": "Le cas échéant, prendre des actions pour acquérir les compétences nécessaires et évaluer l'efficacité des actions entreprises.",
+      "categorie": "Compétences"
+    },
+    {
+      "reference": "ISO 9001:2015 - § 7.3",
+      "texte": "Le personnel de l'organisme doit être conscient de la politique qualité, des objectifs qualité, de sa contribution à l'efficacité du SMQ.",
+      "categorie": "Sensibilisation"
+    },
+    {
+      "reference": "ISO 9001:2015 - § 7.5",
+      "texte": "L'organisme doit déterminer, créer et mettre à jour les informations documentées nécessaires au SMQ.",
+      "categorie": "Documentation"
+    }
+  ]
+}
