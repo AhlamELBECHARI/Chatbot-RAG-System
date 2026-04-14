@@ -164,9 +164,3 @@ npm run dev
 Ce projet démontre la puissance des systèmes RAG appliqués au domaine professionnel, sécurisant l'accès à l'information critique des normes ISO. C'est une solution **scalable, modulaire et adaptable** aux besoins réels du secteur industriel.
 
 ---
-
-## 👨‍💻 Auteur
-Projet réalisé dans le cadre d'un projet académique en IA Appliquée.
-
-## 📄 Licence
-Ce projet est destiné à un usage éducatif et expérimental.
